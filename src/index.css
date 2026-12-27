@@ -830,6 +830,19 @@ a {
 .project-arrow {
   color: #438bff;
   font-size: 22px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.project-arrow:hover {
+  color: #ffffff;
+}
+
+.project-arrow.is-open {
+  transform: rotate(135deg);
 }
 
 @media (max-width: 750px) {
@@ -1141,8 +1154,12 @@ a {
 /* TRYTMA PROJECT CASE STUDY */
 
 .project-details {
-  margin-top: 90px;
+  margin-top: 35px;
   width: 100%;
+  padding: 35px;
+  background: rgba(16, 21, 31, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 8px;
 }
 
 .project-detail-heading {
@@ -1289,65 +1306,11 @@ a {
 
 /* PREMIUM TRYTMA CASE STUDY EXPANSION */
 
-.project-expand {
-  margin-top: 28px;
-}
 
-.project-expand > summary {
-  display: inline-flex;
-  align-items: center;
-  gap: 18px;
-  padding: 15px 23px;
-  color: #ffffff;
-  background: rgba(44, 112, 255, 0.12);
-  border: 1px solid rgba(67, 139, 255, 0.45);
-  border-radius: 5px;
-  cursor: pointer;
-  list-style: none;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 1.5px;
-  transition: all 0.3s ease;
-}
-
-.project-expand > summary::-webkit-details-marker {
-  display: none;
-}
-
-.project-expand > summary::marker {
-  content: "";
-}
-
-.project-expand > summary:hover {
-  background: #2563eb;
-  border-color: #438bff;
-  box-shadow: 0 8px 30px rgba(37, 99, 235, 0.2);
-}
-
-.project-expand > summary span {
-  color: #6f9ee9;
-  font-size: 17px;
-  transition: transform 0.3s ease;
-}
-
-.project-expand[open] > summary span {
-  transform: rotate(180deg);
-}
-
-.project-expand[open] > summary {
-  background: rgba(37, 99, 235, 0.2);
-}
-
-.project-expand .project-details {
-  margin-top: 35px;
-  padding: 35px;
-  background: rgba(16, 21, 31, 0.65);
-  border: 1px solid rgba(255, 255, 255, 0.08);
-  border-radius: 8px;
-}
 
 @media (max-width: 700px) {
-  .project-expand .project-details {
+  .project-details {
+    margin-top: 25px;
     padding: 20px;
   }
 }

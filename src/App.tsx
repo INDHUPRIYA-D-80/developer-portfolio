@@ -1,5 +1,7 @@
-
+import { useState } from 'react';
 function App() {
+  const [showProjectDetails, setShowProjectDetails] = useState(false);
+
   return (
     <main className="portfolio">
       <nav className="navbar">
@@ -57,7 +59,7 @@ function App() {
 
           <div className="hero-stats">
             <div>
-              <strong>1.3<span>+</span></strong>
+              <strong>1.2<span>+</span></strong>
               <small>Years of experience</small>
             </div>
             <div>
@@ -91,7 +93,7 @@ function App() {
           <div className="floating-tag tag-bottom">
             <span className="status-dot"></span> OPEN TO OPPORTUNITIES
           </div>
-          <div className="visual-index">01 / 04</div>
+         
         </div>
       </section>
 
@@ -266,7 +268,7 @@ function App() {
           <span className="screen-dot"></span>
           <span className="screen-dot"></span>
           <span className="screen-dot"></span>
-          <span className="screen-title">TRYTMA / TRAINING MANAGEMENT</span>
+          <span className="screen-title">TRAINING MANAGEMENT</span>
         </div>
 
         <div className="screen-content">
@@ -305,7 +307,7 @@ function App() {
       </div>
 
       <h3>Training Management Application</h3>
-      <p className="project-alias">TRYTMA</p>
+      <p className="project-alias"></p>
 
       <p className="project-description">
         An end-to-end Appian application designed to manage
@@ -324,14 +326,22 @@ function App() {
 
       <div className="project-footer">
         <span>INDEPENDENT DEVELOPMENT OWNERSHIP</span>
-        <span className="project-arrow">↗</span>
+        <button
+  type="button"
+  className={`project-arrow ${showProjectDetails ? 'is-open' : ''}`}
+  aria-expanded={showProjectDetails}
+  aria-label={showProjectDetails ? 'Hide project details' : 'Show project details'}
+  onClick={() => setShowProjectDetails((current) => !current)}
+>
+  ↗
+</button>
       </div>
     </div>
   </article>
 
-  <details className="project-expand">
-  <summary>Explore Project Details <span>↓</span></summary>
+  {showProjectDetails && (
   <div className="project-details">
+    { <div className="project-details">
     <div className="project-detail-heading">
       <span>PROJECT BREAKDOWN</span>
       <h3>From requirements to deployment.</h3>
@@ -479,8 +489,9 @@ function App() {
         validation and documentation.
       </p>
     </div>
-    </div>
-</details>
+    </div>}
+  </div>
+)}
 </section>
 
 
@@ -537,7 +548,7 @@ function App() {
     </p>
 
     <a
-      href="mailto:YOUR_EMAIL@example.com"
+      href="mailto:indhumirthi08@gmail.com"
       className="contact-button"
     >
       Get in touch <span>↗</span>
@@ -546,7 +557,7 @@ function App() {
 
   <div className="contact-decoration">HELLO.</div>
 </section>
-<footer className="site-footer">
+{/* <footer className="site-footer">
   <a href="#home" className="footer-logo">
     INDHU<span>.</span>
   </a>
@@ -569,7 +580,7 @@ function App() {
 >
   LinkedIn ↗
 </a>
-    <a href="YOUR_GITHUB_URL" target="_blank" rel="noreferrer">
+    <a href="https://github.com/INDHUPRIYA-D-80" target="_blank" rel="noreferrer">
       GitHub ↗
     </a>
   </div>
@@ -577,7 +588,7 @@ function App() {
   <span className="copyright">
     © 2026 INDHU PRIYA. ALL RIGHTS RESERVED.
   </span>
-</footer>
+</footer> */}
 
       <div className="bottom-line">
         <span>BASED IN TAMIL NADU, INDIA</span>
