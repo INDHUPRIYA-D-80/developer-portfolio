@@ -1,22 +1,38 @@
-import { useState } from 'react';
+// import { useState } from 'react';
 function App() {
-  const [showProjectDetails, setShowProjectDetails] = useState(false);
-
-  return (
+ return (
     <main className="portfolio">
-      <nav className="navbar">
-        <a className="logo" href="#">INDHU<span>.</span></a>
+      
+<nav className="navbar">
+  <a className="logo" href="#">Indhu Priya</a>
 
-        <div className="nav-links">
-  <a href="#about">About</a>
-  <a href="#skills">Skills</a>
-  <a href="#experience">Experience</a>
-  <a href="#projects">Projects</a>
-  <a href="#education">Education</a>
-</div>
+  <div className="nav-actions">
+    <a
+      href="/IndhuPriya_Resume.pdf"
+      className="nav-action"
+      download
+    >
+      <span>↓</span>
+      Download Resume
+    </a>
 
-        <a href="#contact" className="nav-cta">Let's Connect ↗</a>
-      </nav>
+    <a
+      href="https://www.linkedin.com/in/indhu-priya-63753724b/"
+      className="nav-action"
+      target="_blank"
+      rel="noreferrer"
+    >
+      <span className="linkedin-symbol">in</span>
+      LinkedIn
+    </a>
+
+    <a href="#contact" className="nav-action">
+      <span>✉</span>
+      Contact
+    </a>
+  </div>
+</nav>
+
 
       <section className="hero">
         <div className="hero-content">
@@ -32,30 +48,22 @@ function App() {
 
           <h2>Hi, I'm Indhu Priya — Appian Developer.</h2>
 
-          <p className="intro">
-            I create business applications and workflow solutions
-            that turn complex processes into simpler experiences.
-            Passionate about building meaningful digital solutions.
-          </p>
+         
+<p className="intro">
+  Appian Developer with experience in building business
+  applications, workflow automation and practical
+  solutions that address business needs.
+</p>
+
 
           
+
 <div className="hero-actions">
   <a href="#projects" className="primary-btn">
-    Explore My Work <span>↗</span>
-  </a>
-
-  <a href="#about" className="text-btn">
-    Discover my journey →
-  </a>
-
-  <a
-    href="/IndhuPriya_Resume.pdf"
-    className="text-btn"
-    download="IndhuPriya_Resume.pdf"
-  >
-    Download Resume ↓
+    Explore My Work 
   </a>
 </div>
+
 
           <div className="hero-stats">
             <div>
@@ -87,6 +95,7 @@ function App() {
     className="profile-photo"
   />
 </div>
+<p className="photo-tagline">Learn. Build. Evolve.</p>
           <div className="floating-tag tag-top">
             <span>✳</span> BUILD · AUTOMATE · IMPROVE
           </div>
@@ -97,51 +106,86 @@ function App() {
         </div>
       </section>
 
-      
-<section className="about-section" id="about">
+
+      <section className="about-section" id="about">
   <div className="section-heading">
     <span>01 / ABOUT ME</span>
-    <h2>Building solutions<br />with <em>purpose.</em></h2>
+    <h2>Building business<br />solutions with <em>purpose.</em></h2>
   </div>
 
   <div className="about-content">
-    <div className="about-intro">
-      <p>
-        I'm an Appian Developer with 1.3+ years of
-        professional experience in developing business
-        applications and workflow automation solutions.
-      </p>
-      <p>
-        My experience includes independently developing
-        application interfaces, designing data models,
-        building process workflows and translating
-        business requirements into practical solutions.
-        I've also been involved in stakeholder discussions,
-        deployment, testing and technical documentation.
-      </p>
-    </div>
+    
+<div className="about-intro">
+  <p>
+    I'm an Appian Developer who enjoys working across
+    different aspects of application development, from
+    understanding business requirements to building
+    functional solutions. I value continuous learning,
+    practical problem-solving, and the opportunity to
+    take on new challenges.
+  </p>
+
+  <p>
+    I hold a Bachelor's degree in Electronics and
+    Communication Engineering and started my professional
+    career at WNS Global Services as an Associate Technical
+    Consultant. During my time there, I worked on
+    Appian-based enterprise applications, contributing
+    to application development, workflow automation,
+    user interface design, and business process solutions.
+  </p>
+
+  <p>
+    My experience has helped me develop a practical
+    understanding of the application development lifecycle,
+    from translating requirements into solutions to
+    testing, debugging, and maintaining applications.
+    I enjoy taking ownership of my work, collaborating
+    with others, and continuously improving the way I
+    approach technical challenges.
+  </p>
+
+  <p>
+    Going forward, I look forward to expanding my technical
+    capabilities, exploring emerging technologies, and
+    contributing to solutions that bring together
+    technology and business needs.
+  </p>
+</div>
+
 
     <div className="about-details">
       <div className="detail-card">
         <span>01</span>
         <h3>Appian Development</h3>
-        <p>Developing SAIL interfaces, expression rules and process models.</p>
+        <p>
+          Building SAIL interfaces, expression rules,
+          process models and application features.
+        </p>
       </div>
 
       <div className="detail-card">
         <span>02</span>
         <h3>Data & Workflow Design</h3>
-        <p>Creating structured record models, relationships and process-driven solutions.</p>
+        <p>
+          Structuring record types, defining relationships
+          and developing workflow-driven solutions.
+        </p>
       </div>
 
       <div className="detail-card">
         <span>03</span>
-        <h3>End-to-End Ownership</h3>
-        <p>Contributing across requirements, development, validation and technical documentation.</p>
+        <h3>Requirements to Delivery</h3>
+        <p>
+          Understanding requirements, collaborating with
+          stakeholders and contributing to testing,
+          deployment and documentation.
+        </p>
       </div>
     </div>
   </div>
 </section>
+
 
 <section className="skills-section" id="skills">
   <div className="section-heading">
@@ -203,6 +247,20 @@ function App() {
         <span>Workflow Automation</span>
       </div>
     </div>
+
+    <div className="skill-panel">
+  <span className="panel-number">05 / BUSINESS & DELIVERY</span>
+  <h3>Requirements & Collaboration</h3>
+  <div className="skill-tags">
+    <span>Requirement Gathering</span>
+    <span>Requirement Analysis</span>
+    <span>Stakeholder Management</span>
+    <span>Workflow Documentation</span>
+    <span>Technical Documentation</span>
+  </div>
+</div>
+
+
   </div>
 </section>
 
@@ -221,31 +279,78 @@ function App() {
 
     <div className="experience-right">
       <span className="experience-type">PROFESSIONAL EXPERIENCE</span>
-      <h3>Appian Developer</h3>
+      <h3>Associate Technical Consultant</h3>
       <h4>WNS Global Services Private Limited</h4>
 
       <p>
-        Contributed to the development and delivery of
-        business applications using Appian, translating
-        business requirements into functional solutions.
+        Worked on Appian-based enterprise applications,
+        contributing to low-code application development,
+        workflow automation and business process solutions.
         Took ownership of application development activities,
-        including interface design, workflow implementation,
-        data modelling, testing and technical documentation.
+        including interface design, data modelling, business
+        logic implementation, testing and deployment validation.
       </p>
 
+      <div className="experience-responsibilities">
+        <div>
+          <h5>Application Development</h5>
+          <p>
+            Built 15+ responsive SAIL interfaces with
+            field-level validations, conditional visibility
+            and reusable components. Developed Expression
+            Rules and Query Rules to support application logic
+            and data retrieval.
+          </p>
+        </div>
+
+        <div>
+          <h5>Data Modelling & Management</h5>
+          <p>
+            Designed 15 Record Types and Custom Data Types
+            (CDTs), established data relationships and
+            configured SQL table mappings with Appian
+            data stores and entities.
+          </p>
+        </div>
+
+        <div>
+          <h5>Workflow Automation & Security</h5>
+          <p>
+            Developed Process Models using start forms,
+            gateways, subprocesses and Smart Services.
+            Configured role-based access and separate
+            application experiences for Admin, Trainer
+            and Trainee users.
+          </p>
+        </div>
+
+        <div>
+          <h5>Testing & Collaboration</h5>
+          <p>
+            Performed functional testing, expression rule
+            profiling and debugging across interfaces,
+            rules and Process Models. Participated in
+            requirement discussions and Delivery Manager
+            feedback sessions, and resolved 10+ JIRA-tracked
+            defects.
+          </p>
+        </div>
+      </div>
+
       <div className="experience-highlights">
+        <span>Appian</span>
         <span>SAIL Interfaces</span>
         <span>Process Models</span>
         <span>Record Types</span>
-        <span>Expression Rules</span>
-        <span>Data Modelling</span>
-        <span>Stakeholder Collaboration</span>
-        <span>Deployment & Validation</span>
-        <span>Technical Documentation</span>
+        <span>CDTs</span>
+        <span>SQL / MySQL</span>
+        <span>JIRA</span>
+        <span>Git</span>
       </div>
     </div>
   </div>
 </section>
+
 
       
 <section className="projects-section" id="projects">
@@ -259,89 +364,128 @@ function App() {
     development, structured data modelling and workflow automation.
   </p>
 
-  <article className="project-card">
-    <div className="project-visual">
-      <div className="project-visual-label">FEATURED PROJECT / 01</div>
 
-      <div className="project-screen">
-        <div className="screen-top">
-          <span className="screen-dot"></span>
-          <span className="screen-dot"></span>
-          <span className="screen-dot"></span>
-          <span className="screen-title">TRAINING MANAGEMENT</span>
-        </div>
+  
+<article className="project-card">
 
-        <div className="screen-content">
-          <div className="screen-sidebar">
-            <span></span>
-            <span></span>
-            <span></span>
-            <span></span>
-            <span></span>
-                  </div>
+{/* LEFT COLUMN */}
+<div className="project-info">
 
-          <div className="screen-main">
-            <div className="screen-heading"></div>
-            <div className="screen-metrics">
-              <span></span>
-              <span></span>
-              <span></span>
-            </div>
-            <div className="screen-table">
-              <i></i>
-              <i></i>
-              <i></i>
-              <i></i>
-            </div>
-          </div>
-        </div>
-      </div>
+  <div className="project-meta">
+    <span>01 — PROFESSIONAL PROJECT</span>
+  </div>
 
-      <div className="project-glow"></div>
+  <h3>Training Management Application</h3>
+
+  <div className="project-tech">
+    <span>Appian</span>
+    <span>SAIL</span>
+    <span>Expression Rules</span>
+    <span>Process Models</span>
+    <span>Record Types</span>
+    <span>CDTs</span>
+  </div>
+
+  <p className="project-intro">
+  An end-to-end Appian application designed to manage
+  organizational training activities, from training setup
+  and batch management to trainee learning, assessments
+  and reporting. The application brings together
+  administrative configuration, trainer operations,
+  study materials, quizzes and training reports.
+</p>
+
+  <div className="project-outcome">
+    <span>MY CONTRIBUTION</span>
+    <h3>End-to-end ownership beyond development.</h3>
+    <p>
+      This experience strengthened my ability to take
+      ownership of an application, translate stakeholder
+      requirements into working features, manage application
+      data and support delivery through deployment,
+      validation and documentation.
+    </p>
+  </div>
+
+  <div className="project-modules">
+    <div className="project-detail-heading">
+      <span>APPLICATION FUNCTIONALITY</span>
+      <h3>Five key areas of the application.</h3>
     </div>
 
-    <div className="project-info">
-      <div className="project-meta">
-        <span>01 — PROFESSIONAL APPLICATION</span>
-        <span className="project-status">DEPLOYED & VALIDATED</span>
+    <div className="module-list">
+
+      <div className="module-item">
+        <span>01</span>
+        <div>
+          <h4>Admin</h4>
+          <p>
+            Training streams, training plans, study material
+            configuration and quiz creation.
+          </p>
+        </div>
       </div>
 
-      <h3>Training Management Application</h3>
-      <p className="project-alias"></p>
-
-      <p className="project-description">
-        An end-to-end Appian application designed to manage
-        organizational training activities, from training setup
-        and batch management to trainee learning, assessments
-        and reporting.
-      </p>
-
-      <div className="project-tech">
-        <span>Appian</span>
-        <span>SAIL</span>
-        <span>Expression Rules</span>
-        <span>Process Models</span>
-        <span>Record Types</span>
+      <div className="module-item">
+        <span>02</span>
+        <div>
+          <h4>Trainer</h4>
+          <p>
+            Batch creation, trainee details, daily training
+            progress, feedback and batch management.
+          </p>
+        </div>
       </div>
 
-      <div className="project-footer">
-        <span>INDEPENDENT DEVELOPMENT OWNERSHIP</span>
-        <button
-  type="button"
-  className={`project-arrow ${showProjectDetails ? 'is-open' : ''}`}
-  aria-expanded={showProjectDetails}
-  aria-label={showProjectDetails ? 'Hide project details' : 'Show project details'}
-  onClick={() => setShowProjectDetails((current) => !current)}
->
-  ↗
-</button>
+      <div className="module-item">
+        <span>03</span>
+        <div>
+          <h4>Study Material</h4>
+          <p>
+            Access to learning topics and their associated
+            study resources.
+          </p>
+        </div>
       </div>
+
+      <div className="module-item">
+        <span>04</span>
+        <div>
+          <h4>Quiz</h4>
+          <p>
+            Topic-based assessments, quiz attempts and
+            answer review.
+          </p>
+        </div>
+      </div>
+
+      <div className="module-item">
+        <span>05</span>
+        <div>
+          <h4>Reports</h4>
+          <p>
+            Year-wise training reports, monthly summaries,
+            batch-level details and filters.
+          </p>
+        </div>
+      </div>
+
     </div>
-  </article>
+  </div>
 
-  {showProjectDetails && (
+  <div className="project-footer">
+    <span>INDEPENDENT DEVELOPMENT OWNERSHIP</span>
+  </div>
+
+</div>
+
+{/* RIGHT COLUMN */}
+<div className="project-description-panel">
+
+  <span className="project-type-label">INTERNAL APP</span>
+
   <div className="project-details">
-    { <div className="project-details">
+
     <div className="project-detail-heading">
       <span>PROJECT BREAKDOWN</span>
       <h3>From requirements to deployment.</h3>
@@ -353,6 +497,7 @@ function App() {
     </div>
 
     <div className="project-responsibilities">
+
       <div className="responsibility-card">
         <span className="responsibility-number">01</span>
         <h4>Application Development</h4>
@@ -412,86 +557,123 @@ function App() {
           later handled its work when the developer was unavailable.
         </p>
       </div>
+
     </div>
-
-    <div className="project-modules">
-      <div className="project-detail-heading">
-        <span>APPLICATION FUNCTIONALITY</span>
-        <h3>Five key areas of the application.</h3>
-      </div>
-
-      <div className="module-list">
-        <div className="module-item">
-          <span>01</span>
-          <div>
-            <h4>Admin</h4>
-            <p>
-              Training streams, training plans, study material
-              configuration and quiz creation.
-            </p>
-          </div>
-        </div>
-
-        <div className="module-item">
-          <span>02</span>
-          <div>
-            <h4>Trainer</h4>
-            <p>
-              Batch creation, trainee details, daily training
-              progress, feedback and batch management.
-            </p>
-          </div>
-        </div>
-
-        <div className="module-item">
-          <span>03</span>
-          <div>
-            <h4>Study Material</h4>
-            <p>
-              Access to learning topics and their associated
-              study resources.
-            </p>
-          </div>
-        </div>
-
-        <div className="module-item">
-          <span>04</span>
-          <div>
-            <h4>Quiz</h4>
-            <p>
-              Topic-based assessments, quiz attempts and
-              answer review.
-            </p>
-          </div>
-        </div>
-
-        <div className="module-item">
-          <span>05</span>
-          <div>
-            <h4>Reports</h4>
-            <p>
-              Year-wise training reports, monthly summaries,
-              batch-level details and filters.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div className="project-outcome">
-      <span>MY CONTRIBUTION</span>
-      <h3>End-to-end ownership beyond development.</h3>
-      <p>
-        This experience strengthened my ability to take
-        ownership of an application, translate stakeholder
-        requirements into working features, manage application
-        data and support delivery through deployment,
-        validation and documentation.
-      </p>
-    </div>
-    </div>}
   </div>
-)}
+</div>
+
+</article>
+
+<article className="project-card">
+  <div className="project-info">
+    <div className="project-meta">
+      <span>02 — PROFESSIONAL PROJECT</span>
+    </div>
+
+    <h3>Show Promo Deliverable Management</h3>
+
+    <div className="project-tech">
+      <span>Appian</span>
+      <span>SAIL</span>
+      <span>Process Models</span>
+      <span>Record Types</span>
+      <span>Workflow Automation</span>
+      <span>Reporting</span>
+    </div>
+
+    <div className="project-footer">
+      <span>INDEPENDENT DEVELOPMENT OWNERSHIP</span>
+    </div>
+  </div>
+
+  <div className="project-description-panel">
+    <span className="project-type-label">POC</span>
+
+    <p>
+      An Appian application designed to manage show promotional
+      deliverable requests through a structured approval workflow.
+      The application supports request submission by Production,
+      review by Creative, and final approval or rejection by
+      Media Science, with status tracking throughout the process.
+    </p>
+  </div>
+</article>
+
+<article className="project-card">
+  <div className="project-info">
+    <div className="project-meta">
+      <span>03 — PROFESSIONAL PROJECT</span>
+    </div>
+
+    <h3>Issue Work Permission</h3>
+
+    <div className="project-tech">
+      <span>Appian</span>
+      <span>SAIL</span>
+      <span>Process Models</span>
+      <span>Workflow Automation</span>
+      <span>Document Generation</span>
+      <span>Reporting</span>
+    </div>
+
+    <div className="project-footer">
+      <span>INDEPENDENT DEVELOPMENT OWNERSHIP</span>
+    </div>
+  </div>
+
+  <div className="project-description-panel">
+    <span className="project-type-label">POC</span>
+
+    <p>
+      An Appian-based application designed to digitize contractor
+      work-permission requests through a structured approval
+      process involving Supervision, Safety and Security
+      departments. It manages safety conditions, multi-stage
+      approvals and digitally signed work-permit generation.
+    </p>
+  </div>
+</article>
+
+
+<article className="project-card">
+  <div className="project-info">
+    <div className="project-meta">
+      <span>04 — PROFESSIONAL PROJECT</span>
+    </div>
+
+    <h3>Car Insurance Claim Management</h3>
+
+    <div className="project-tech">
+      <span>Appian</span>
+      <span>SAIL</span>
+      <span>Process Models</span>
+      <span>Record Types</span>
+      <span>Workflow Automation</span>
+      <span>Reporting</span>
+    </div>
+
+    <div className="project-footer">
+      <span>DEVELOPMENT HANDLED INDEPENDENTLY · TEAM PROJECT</span>
+    </div>
+  </div>
+
+  <div className="project-description-panel">
+    <span className="project-type-label">POC</span>
+
+    <p>
+      An Appian application designed to streamline car insurance
+      claim submissions by dealer service stations. It manages
+      claims through a Maker–Checker review process followed by
+      Finance approval, with claim tracking, automated
+      notifications and audit history.
+    </p>
+  </div>
+</article>
+
+
+ 
+  
+
 </section>
 
 
@@ -506,13 +688,23 @@ function App() {
       <span className="credential-index">01 / PROFESSIONAL CERTIFICATION</span>
       <div className="credential-icon">✳</div>
       <h3>Appian Certified Associate Developer</h3>
-      <p className="credential-code">ACD100</p>
+      <p className="credential-code">ACD100  <span className="credential-tag">APPIAN CERTIFIED</span></p>
       <p className="credential-description">
         Certified in Appian application development,
         demonstrating foundational knowledge of the
         Appian platform and its development concepts.
       </p>
-      <span className="credential-tag">APPIAN CERTIFIED</span>
+
+<a
+  href="https://community.appian.com/members/indhupriyad634717-301839"
+  target="_blank"
+  rel="noreferrer"
+  className="certificate-link"
+>
+  View Appian Profile 
+</a>
+
+     
     </article>
 
     <article className="credential-card">
@@ -541,11 +733,13 @@ function App() {
     </h2>
 
     <p>
-      I'm open to opportunities in Appian development
-      where I can apply my technical skills, contribute
-      to business solutions and continue growing as a developer.
-      I'd love to hear from you.
-    </p>
+  I'm open to opportunities where I can apply my
+  knowledge, strengthen my technical skills, take on
+  new challenges and contribute to meaningful solutions.
+  I'm always eager to learn, grow professionally and
+  be part of a team that creates value through technology.
+</p>
+
 
     <a
       href="mailto:indhumirthi08@gmail.com"
@@ -555,7 +749,7 @@ function App() {
     </a>
   </div>
 
-  <div className="contact-decoration">HELLO.</div>
+  {/* <div className="contact-decoration">HELLO.</div> */}
 </section>
 {/* <footer className="site-footer">
   <a href="#home" className="footer-logo">
@@ -592,7 +786,7 @@ function App() {
 
       <div className="bottom-line">
         <span>BASED IN TAMIL NADU, INDIA</span>
-        <span>DESIGNED TO BUILD WHAT MATTERS ↘</span>
+        <span>DESIGNED TO BUILD WHAT MATTERS </span>
       </div>
     </main>
   );
