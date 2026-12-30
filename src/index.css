@@ -397,6 +397,38 @@ white-space: nowrap;
   color: #438bff;
   font-style: normal;
 }
+.academic-projects-heading {
+  margin-top: 120px;
+  padding-top: 70px;
+  border-top: 1px solid rgba(255,255,255,.07);
+}
+
+.academic-projects-heading > span {
+  color: #438bff;
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.academic-projects-heading h2 {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: clamp(36px, 4vw, 52px);
+  line-height: 1.08;
+  letter-spacing: -2px;
+  margin-top: 20px;
+}
+
+.academic-projects-heading h2 em {
+  color: #438bff;
+  font-style: normal;
+}
+
+.academic-projects-heading p {
+  color: #929bad;
+  font-size: 13px;
+  line-height: 1.9;
+  margin-top: 18px;
+}
 
 
 .about-section {
@@ -939,12 +971,63 @@ gap: 40px;
   margin: 0;
 }
 .project-description-panel {
+  margin: 24px;
   padding: 40px;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  border-left: 1px solid rgba(255,255,255,.08);
   position: relative;
+
+  background: linear-gradient(
+    120deg,
+    rgba(35,111,255,.12),
+    rgba(16,21,31,.8)
+  );
+
+  border: 1px solid rgba(67,139,255,.2);
+  border-radius: 7px;
+}
+
+.project-description-panel p {
+  color: #a1aabc;
+  font-size: 14px;
+  line-height: 1.9;
+  margin: 0;
+}
+.description-heading {
+  color: #438bff;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.project-highlights {
+  margin-top: 28px;
+}
+
+.project-highlights > span {
+  display: block;
+  color: #929bad;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+}
+
+.highlight-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.highlight-tags span {
+  color: #b8c9e5;
+  font-size: 10px;
+  padding: 7px 11px;
+  border: 1px solid rgba(67,139,255,.25);
+  border-radius: 4px;
+  background: rgba(35,111,255,.06);
 }
 
 .project-meta {
@@ -1037,7 +1120,10 @@ gap: 40px;
   .projects-section {
     padding: 80px 0;
   }
-
+  .academic-projects-heading {
+    margin-top: 80px;
+    padding-top: 45px;
+  }
   .projects-grid {
     grid-template-columns: 1fr;
     gap: 25px;
@@ -1054,9 +1140,8 @@ gap: 40px;
   }
   
   .project-description-panel {
+    margin: 0 24px 24px;
     padding: 24px;
-    border-left: none;
-    border-top: 1px solid rgba(255,255,255,.08);
   }
   
   .project-type-label {

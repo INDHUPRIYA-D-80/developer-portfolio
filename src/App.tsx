@@ -588,7 +588,9 @@ function App() {
 
   <div className="project-description-panel">
     <span className="project-type-label">POC</span>
-
+    <span className="description-heading">
+  PROJECT OVERVIEW
+</span>
     <p>
       An Appian application designed to manage show promotional
       deliverable requests through a structured approval workflow.
@@ -596,6 +598,14 @@ function App() {
       review by Creative, and final approval or rejection by
       Media Science, with status tracking throughout the process.
     </p>
+    <div className="project-highlights">
+  <span>KEY CAPABILITIES</span>
+  <div className="highlight-tags">
+    <span>Three-Stage Approvals</span>
+    <span>Automated Notifications</span>
+    <span>Excel Export & Reporting</span>
+  </div>
+</div>
   </div>
 </article>
 
@@ -623,7 +633,9 @@ function App() {
 
   <div className="project-description-panel">
     <span className="project-type-label">POC</span>
-
+    <span className="description-heading">
+  PROJECT OVERVIEW
+</span>
     <p>
       An Appian-based application designed to digitize contractor
       work-permission requests through a structured approval
@@ -631,6 +643,14 @@ function App() {
       departments. It manages safety conditions, multi-stage
       approvals and digitally signed work-permit generation.
     </p>
+    <div className="project-highlights">
+  <span>KEY CAPABILITIES</span>
+  <div className="highlight-tags">
+    <span>Multi-stage Approvals</span>
+    <span>Safety Validation</span>
+    <span>Digital Permits</span>
+  </div>
+</div>
   </div>
 </article>
 
@@ -659,7 +679,9 @@ function App() {
 
   <div className="project-description-panel">
     <span className="project-type-label">POC</span>
-
+    <span className="description-heading">
+  PROJECT OVERVIEW
+</span>
     <p>
       An Appian application designed to streamline car insurance
       claim submissions by dealer service stations. It manages
@@ -667,13 +689,111 @@ function App() {
       Finance approval, with claim tracking, automated
       notifications and audit history.
     </p>
+    <div className="project-highlights">
+  <span>KEY CAPABILITIES</span>
+  <div className="highlight-tags">
+    <span>Maker–Checker Review</span>
+    <span>Finance Approval</span>
+    <span>Claim Tracking</span>
+  </div>
+</div>
   </div>
 </article>
+<div className="academic-projects-heading">
+  <span>02 / ACADEMIC & TECHNICAL WORK</span>
+  <h2>Beyond <em>Appian.</em></h2>
+  <p>
+    Academic projects exploring computer vision,
+    robotics and engineering applications.
+  </p>
+</div>
 
+<article className="project-card">
+  <div className="project-info">
+    <div className="project-meta">
+      <span>01 — ACADEMIC PROJECT</span>
+    </div>
 
- 
-  
+    <h3>YOLO-Based Weed Detection</h3>
 
+    <div className="project-tech">
+      <span>Python</span>
+      <span>YOLOv8</span>
+      <span>Computer Vision</span>
+      <span>Google Colab</span>
+      <span>NVIDIA Jetson</span>
+    </div>
+
+    <div className="project-footer">
+      <span>AGRICULTURAL COMPUTER VISION</span>
+    </div>
+  </div>
+
+  <div className="project-description-panel">
+    <span className="project-type-label">ACADEMIC</span>
+    <span className="description-heading">
+  PROJECT OVERVIEW
+</span>
+    <p>
+      Developed an agricultural weed detection system using
+      YOLOv8 with approximately 700 original images across
+      turmeric, onion and weed datasets. Evaluated YOLOv8s
+      and YOLOv8n models, selecting YOLOv8n with 98.64%
+      accuracy and 227.3 FPS for implementation on the
+      NVIDIA Jetson Orin Nano.
+    </p>
+    <div className="project-highlights">
+  <span>KEY CAPABILITIES</span>
+  <div className="highlight-tags">
+    <span>Model Evaluation</span>
+    <span>Weed Detection</span>
+    <span>Edge Deployment</span>
+  </div>
+</div>
+  </div>
+</article>
+<article className="project-card">
+  <div className="project-info">
+    <div className="project-meta">
+      <span>02 — ACADEMIC PROJECT</span>
+    </div>
+
+    <h3>Agricultural Robotic End Effector</h3>
+
+    <div className="project-tech">
+      <span>Robotics</span>
+      <span>Embedded Systems</span>
+      <span>Mechanical Design</span>
+      <span>Arduino</span>
+    </div>
+
+    <div className="project-footer">
+      <span>AGRICULTURAL ROBOTICS · RESEARCH PROJECT</span>
+    </div>
+  </div>
+
+  <div className="project-description-panel">
+    <span className="project-type-label">ACADEMIC</span>
+    <span className="description-heading">
+  PROJECT OVERVIEW
+</span>
+    <p>
+      Worked on the design and development of an agricultural
+      robotic end effector, focusing on mechanical components
+      and actuator-based movement. Contributed to the
+      development and technical work, with the project
+      documented through an academic research paper.
+    </p>
+    <div className="project-highlights">
+  <span>KEY CAPABILITIES</span>
+  <div className="highlight-tags">
+    <span>Mechanical Design</span>
+    <span>Actuator Movement</span>
+    <span>Agricultural Application</span>
+  </div>
+</div>
+  </div>
+</article>
 </section>
 
 
