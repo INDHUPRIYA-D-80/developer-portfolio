@@ -274,7 +274,7 @@ function App() {
   <div className="experience-card">
     <div className="experience-left">
       <span className="experience-date">JUN 2025 — AUG 2026</span>
-      <span className="experience-duration">1.3 YEARS</span>
+      <span className="experience-duration">1.2+ YEARS</span>
     </div>
 
     <div className="experience-right">
@@ -573,13 +573,13 @@ function App() {
     <h3>Show Promo Deliverable Management</h3>
 
     <div className="project-tech">
-      <span>Appian</span>
-      <span>SAIL</span>
-      <span>Process Models</span>
-      <span>Record Types</span>
-      <span>Workflow Automation</span>
-      <span>Reporting</span>
-    </div>
+  <span>Appian</span>
+  <span>SAIL</span>
+  <span>Record Types</span>
+  <span>Process Models</span>
+  <span>Expression Rules</span>
+  <span>Excel Export</span>
+</div>
 
     <div className="project-footer">
       <span>INDEPENDENT DEVELOPMENT OWNERSHIP</span>
@@ -618,13 +618,13 @@ function App() {
     <h3>Issue Work Permission</h3>
 
     <div className="project-tech">
-      <span>Appian</span>
-      <span>SAIL</span>
-      <span>Process Models</span>
-      <span>Workflow Automation</span>
-      <span>Document Generation</span>
-      <span>Reporting</span>
-    </div>
+  <span>Appian</span>
+  <span>SAIL</span>
+  <span>Process Models</span>
+  <span>Smart Services</span>
+  <span>Email Automation</span>
+  <span>Document Generation</span>
+</div>
 
     <div className="project-footer">
       <span>INDEPENDENT DEVELOPMENT OWNERSHIP</span>
@@ -664,13 +664,13 @@ function App() {
     <h3>Car Insurance Claim Management</h3>
 
     <div className="project-tech">
-      <span>Appian</span>
-      <span>SAIL</span>
-      <span>Process Models</span>
-      <span>Record Types</span>
-      <span>Workflow Automation</span>
-      <span>Reporting</span>
-    </div>
+  <span>Appian</span>
+  <span>SAIL</span>
+  <span>Record Types</span>
+  <span>CDTs</span>
+  <span>Expression Rules</span>
+  <span>Role-Based Security</span>
+</div>
 
     <div className="project-footer">
       <span>DEVELOPMENT HANDLED INDEPENDENTLY · TEAM PROJECT</span>
@@ -717,13 +717,11 @@ function App() {
     <h3>YOLO-Based Weed Detection</h3>
 
     <div className="project-tech">
-      <span>Python</span>
-      <span>YOLOv8</span>
-      <span>Computer Vision</span>
-      <span>Google Colab</span>
-      <span>NVIDIA Jetson</span>
-    </div>
-
+  <span>Python</span>
+  <span>YOLO Model Variants</span>
+  <span>Google Colab</span>
+  <span>NVIDIA Jetson Orin Nano</span>
+</div>
     <div className="project-footer">
       <span>AGRICULTURAL COMPUTER VISION</span>
     </div>
@@ -745,10 +743,10 @@ function App() {
     <div className="project-highlights">
   <span>KEY CAPABILITIES</span>
   <div className="highlight-tags">
-    <span>Model Evaluation</span>
-    <span>Weed Detection</span>
-    <span>Edge Deployment</span>
-  </div>
+  <span>Model Performance Benchmarking</span>
+  <span>Real-Time Weed Detection</span>
+  <span>Edge Deployment</span>
+</div>
 </div>
   </div>
 </article>
@@ -761,11 +759,11 @@ function App() {
     <h3>Agricultural Robotic End Effector</h3>
 
     <div className="project-tech">
-      <span>Robotics</span>
-      <span>Embedded Systems</span>
-      <span>Mechanical Design</span>
-      <span>Arduino</span>
-    </div>
+  <span>Robotics</span>
+  <span>Mechanical Design</span>
+  <span>Actuator Mechanisms</span>
+  <span>Agricultural Engineering</span>
+</div>
 
     <div className="project-footer">
       <span>AGRICULTURAL ROBOTICS · RESEARCH PROJECT</span>
@@ -787,10 +785,10 @@ function App() {
     <div className="project-highlights">
   <span>KEY CAPABILITIES</span>
   <div className="highlight-tags">
-    <span>Mechanical Design</span>
-    <span>Actuator Movement</span>
-    <span>Agricultural Application</span>
-  </div>
+  <span>Dual End Effector Design</span>
+  <span>Weed Extraction & Rotary Destruction</span>
+  <span>Agricultural Robotic Mechanisms</span>
+</div>
 </div>
   </div>
 </article>
@@ -861,12 +859,22 @@ function App() {
 </p>
 
 
-    <a
-      href="mailto:indhumirthi08@gmail.com"
-      className="contact-button"
-    >
-      Get in touch <span>↗</span>
-    </a>
+   
+<a
+  href="mailto:indhumirthi08@gmail.com"
+  className="contact-button"
+  onClick={(event) => {
+    if (window.matchMedia("(min-width: 769px)").matches) {
+      event.preventDefault();
+
+      window.location.href =
+        "https://mail.google.com/mail/?view=cm&fs=1&to=indhumirthi08@gmail.com";
+    }
+  }}
+>
+  Get in touch <span>↗</span>
+</a>
+
   </div>
 
   {/* <div className="contact-decoration">HELLO.</div> */}
@@ -904,10 +912,15 @@ function App() {
   </span>
 </footer> */}
 
-      <div className="bottom-line">
-        <span>BASED IN TAMIL NADU, INDIA</span>
-        <span>DESIGNED TO BUILD WHAT MATTERS </span>
-      </div>
+<div className="bottom-line">
+  <span>BASED IN TAMIL NADU, INDIA</span>
+
+  <span className="footer-copyright">
+    © 2026 INDHU PRIYA D. ALL RIGHTS RESERVED.
+  </span>
+
+  <span>DESIGNED & BUILT WITH PURPOSE</span>
+</div>
     </main>
   );
 }
